@@ -1,8 +1,8 @@
 [[SandboxVM]]
 arch = "aarch64"
-git-tree-sha1 = "3bd94da7db04f8ec0886b335d5305e1a8bd796ea"
+git-tree-sha1 = "0681babebc47c20c88cfebaedbe9f6ada9940524"
 os = "macos"
 
     [[SandboxVM.download]]
-    sha256 = "23b7d68c16cebbb62548e6e2e86349ca59628875c590df1f55636496c45c3550"
-    url = "https://github.com/JuliaBinaryWrappers/SandboxVM_jll.jl/releases/download/SandboxVM-v2026.12.4+0/SandboxVM.v2026.12.4.aarch64-apple-darwin.tar.gz"
+    sha256 = "6912f2f466b3d372329769c146073c4ca181fac7186de17cce9d554f1249a5c9"
+    url = "https://github.com/JuliaBinaryWrappers/SandboxVM_jll.jl/releases/download/SandboxVM-v2026.12.5+0/SandboxVM.v2026.12.5.aarch64-apple-darwin.tar.gz"
