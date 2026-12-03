@@ -1,0 +1,8 @@
+[[SandboxVM]]
+arch = "aarch64"
+git-tree-sha1 = "514d5a7109c441038abeee9d2c500fb4610cb259"
+os = "macos"
+
+    [[SandboxVM.download]]
+    sha256 = "c14c6627f1bb95061b395404da89e66a9c0fcb77a281fe5d8b147e24475f5e53"
+    url = "https://github.com/JuliaBinaryWrappers/SandboxVM_jll.jl/releases/download/SandboxVM-v2026.12.3+0/SandboxVM.v2026.12.3.aarch64-apple-darwin.tar.gz"

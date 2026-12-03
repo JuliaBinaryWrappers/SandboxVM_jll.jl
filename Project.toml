@@ -1,0 +1,16 @@
+version = "2026.12.3+0"
+name = "SandboxVM_jll"
+uuid = "1a8af304-e408-5ac1-87b5-d1f6ccd95885"
+
+[deps]
+libkrun_jll = "91865582-4965-59b3-9514-b3a71dcc345d"
+Libdl = "8f399da3-3557-5675-b5ff-fb832c97cbdb"
+JLLWrappers = "692b3bcd-3c85-4b1f-b108-f13ce0eb3210"
+Artifacts = "56f22d72-fd6d-98f1-02f0-08ddc0907c33"
+
+[compat]
+Libdl = "< 0.0.1, 1"
+julia = "1.6"
+JLLWrappers = "1.7.0"
+libkrun_jll = "1.19.8"
+Artifacts = "< 0.0.1, 1"
